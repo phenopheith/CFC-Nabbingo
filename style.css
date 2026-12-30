@@ -131,6 +131,10 @@ table{
    
 }
 
+.Programmes{
+    display: none;
+}
+
 .second h2{
     margin-top:30px ;
     font-size: 1.2rem;
@@ -287,11 +291,8 @@ textarea{
     
     }
     table{
-    width: 97%;
-    margin: auto;
-    align-items: left;
-    justify-content: space-between;
-    text-align: center;
+    display: none;
+
     }
     .second{
         background-color: white;
