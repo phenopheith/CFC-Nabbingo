@@ -43,6 +43,9 @@ nav a:hover{
     border-radius: 20px;
     padding-bottom: 40px;
     padding-top: 20px;
+    padding-left: 6px;
+    padding-right: 6px;
+    
 }
 .Intro h1{
     text-align: center;
@@ -129,12 +132,14 @@ table{
 }
 
 .second h2{
+    margin-top:30px ;
     font-size: 1.2rem;
     margin-left: 10px;
     color: blue;
 } 
 .second h2,p{
     margin-left: 10px;
+    
     
 
 
@@ -238,4 +243,77 @@ textarea{
     padding-bottom: 40px;
     padding-top: 20px;
 
+}
+
+@media(max-width:720px){
+    *{
+        margin-right: 20px;
+        font-size: 1rem;
+        
+
+    }
+    img{
+    width: 100%;
+    }
+    
+    .logo img{
+        width:100px;
+        height: 100px;
+        margin-left: 70px;
+    }
+    nav {
+         margin-right: 20px;
+         margin-left: 35px;
+         
+
+         
+    }
+    nav a{
+        margin: 0;
+    }
+    
+    
+    
+    .our img{
+     width: 97%;
+     margin:0;
+     margin-left: 15px;
+     
+     
+    }
+    footer{
+    width: 450px;
+    
+    
+    }
+    table{
+    width: 97%;
+    margin: auto;
+    align-items: left;
+    justify-content: space-between;
+    text-align: center;
+    }
+    .second{
+        background-color: white;
+    }
+    .music img{
+        margin: 0;
+        width: 100%;
+    }
+    .family img{
+        width: 95%;
+        margin: 0;
+        gap:auto;
+        border-radius: 25px;
+    }
+    input,textarea{
+        width: 80%;
+        margin: 10px;
+        margin-left: 35px;
+        
+    }
+    button{
+        margin-top: 10px;
+        margin-left:96px ;
+    }
 }
